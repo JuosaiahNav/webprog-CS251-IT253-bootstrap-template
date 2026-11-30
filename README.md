@@ -1,2 +1,1 @@
-# webprog-CS251-IT253-bootstrap-template
-webprog-CS251-IT253-bootstrap-template
+# webprog-cf251-bootstrap-template
